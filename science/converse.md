@@ -54,7 +54,7 @@ The integrated trace norm of this derivative is at least $`d\arcsin\sqrt{1-\eta}
 w_i=\frac{r_i-\sigma_i Uv_i}{\sqrt{1-\sigma_i^2}}
 ```
 
-are orthonormal, and $`(\arcsin\sigma_i)'=\operatorname{Re}\langle w_i,\dot Uv_i\rangle`$ almost everywhere. At a repeated interior value choose singular vectors diagonalizing its first variation. Replacing the derivative of $`\arcsin s`$ by $`(1-s^2+\delta)^{-1/2}`$ gives trace-norm-dual weights of magnitude at most one. At the endpoints of the singular-value interval the singular-value derivative is zero almost everywhere on the corresponding level set. Integrate and take $`\delta\downarrow0`$. This is the trace-norm length bound for the sum of subspace angles.
+are orthonormal, and $`(\arcsin\sigma_i)'=\mathrm{Re}\langle w_i,\dot Uv_i\rangle`$ almost everywhere. At a repeated interior value choose singular vectors diagonalizing its first variation. Replacing the derivative of $`\arcsin s`$ by $`(1-s^2+\delta)^{-1/2}`$ gives trace-norm-dual weights of magnitude at most one. At the endpoints of the singular-value interval the singular-value derivative is zero almost everywhere on the corresponding level set. Integrate and take $`\delta\downarrow0`$. This is the trace-norm length bound for the sum of subspace angles.
 
 Let $`P`$ project onto the range of $`\Delta^{1/2}Y`$. Its rank is at most $`m`$. Schatten Hölder and compression of the positive inverse-loss matrix give
 
@@ -76,15 +76,15 @@ d^2\arcsin^2\!\sqrt{1-\eta}
 \int_0^T\|\Delta^{1/2}Y(t)\|_2^2\,dt .
 ```
 
-The integral is $`\operatorname{tr}(I_S-M(T))\leq d\eta`$, proving the finite bound. In particular, any sequence with $`\eta\to0`$ obeys $`T\eta\geq\pi^2 d/(4g^2 S_p(\Delta))(1-o(1))`$.
+The integral is $`\mathrm{tr}(I_S-M(T))\leq d\eta`$, proving the finite bound. In particular, any sequence with $`\eta\to0`$ obeys $`T\eta\geq\pi^2 d/(4g^2 S_p(\Delta))(1-o(1))`$.
 
 ## Sharpen the finite lower bound
 
 Separate spent bus loss and the surviving excitation outside the receiver. In the lossless-endpoint problem put $`h_0=1-\eta`$ and $`s_0=h_0-a^2`$, and define
 
 ```math
-\ell=\frac{\operatorname{tr}(I_S-M(T))}{d},\qquad
-\lambda=\frac{\operatorname{tr}(M(T)-X_R^\dagger X_R)}{d},
+\ell=\frac{\mathrm{tr}(I_S-M(T))}{d},\qquad
+\lambda=\frac{\mathrm{tr}(M(T)-X_R^\dagger X_R)}{d},
 \qquad X_R=P_R X(T).
 ```
 
@@ -98,7 +98,7 @@ Both are nonnegative and $`\ell+\lambda\leq\eta`$ because $`X_R^\dagger X_R\succ
 
 The integral of $`\lVert Y(t)\rVert_\infty^2`$ is at most $`d\ell/\Delta_1`$. Apply Cauchy–Schwarz to the trace-norm speed with the integrated weight. The length is at most $`g\sqrt{S_p(\Delta)d\ell\,[T/h_0+d\ell/(\Delta_1 h_0 s_0)]}`$.
 
-Let $`\alpha_i`$ be the final principal angles from the moving subspace to the receiver. The sum of their squared sines is the trace of $`U^\dagger(I-P_R)U`$. Since $`X^\dagger X\succeq h_0 I_S`$ at the end and $`\operatorname{tr}(X^\dagger(I-P_R)X)\leq d\lambda`$, the sum is at most $`d\lambda/h_0`$. Use $`\alpha_i\leq(\pi/2)\sin\alpha_i`$ and Cauchy–Schwarz to get required length at least $`(d\pi/2)(1-\sqrt{\lambda/h_0})_+`$. Define
+Let $`\alpha_i`$ be the final principal angles from the moving subspace to the receiver. The sum of their squared sines is the trace of $`U^\dagger(I-P_R)U`$. Since $`X^\dagger X\succeq h_0 I_S`$ at the end and $`\mathrm{tr}(X^\dagger(I-P_R)X)\leq d\lambda`$, the sum is at most $`d\lambda/h_0`$. Use $`\alpha_i\leq(\pi/2)\sin\alpha_i`$ and Cauchy–Schwarz to get required length at least $`(d\pi/2)(1-\sqrt{\lambda/h_0})_+`$. Define
 
 ```math
 C=\frac{\pi^2d}{4g^2S_p(\Delta)},\qquad

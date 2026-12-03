@@ -1,6 +1,6 @@
 # Multirail Quantum Transfer
 
-**When does an extra bus mode improve quantum state transfer?** With an operator-norm cap, the longest bus lifetimes add up to the logical code dimension. With a cap on total squared coupling, the longest-lived mode alone attains the optimal leading fidelity.
+**When does an extra bus mode improve quantum state transfer?** With an operator-norm cap, the longest bus lifetimes contribute additively, up to one mode per code dimension. With a cap on total squared coupling, the longest-lived mode alone attains the optimal leading fidelity.
 
 An unknown state occupies one excitation across $`d`$ sender rails and may be entangled with a reference. It must reach $`d`$ receiver rails through $`r`$ lossy bus modes. Both endpoints lose population at rate $`\kappa`$. Sort the bus rates $`\Gamma_1\leq\cdots\leq\Gamma_r`$ and put $`m=\min(d,r)`$. At fixed dimensions, coupling cap $`g`$ and positive bus rates, the smallest worst-input infidelity over all durations obeys
 

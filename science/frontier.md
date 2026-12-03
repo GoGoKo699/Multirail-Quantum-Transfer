@@ -37,9 +37,9 @@ The leading infidelity is $`(\pi/g)\sqrt{\kappa d/S_p(\Gamma)}`$.
 
 | Pointwise norm cap on the coupling | $`S_p(\Gamma)`$ | Equal bus decay rates $`\Gamma_j=\gamma`$ |
 | --- | --- | --- |
-| Frobenius, $`\|V\|_F\leq g`$ | $`1/\Gamma_1`$ | $`1/\gamma`$ |
+| Frobenius, $`\lVert V\rVert_F\leq g`$ | $`1/\Gamma_1`$ | $`1/\gamma`$ |
 | Schatten $`p`$, $`2\lt p\lt\infty`$ | $`(\sum_{j=1}^m\Gamma_j^{-q})^{1/q}`$ | $`m^{1-2/p}/\gamma`$ |
-| Operator, $`\|V\|_{\rm op}\leq g`$ | $`\sum_{j=1}^m\Gamma_j^{-1}`$ | $`m/\gamma`$ |
+| Operator, $`\lVert V\rVert_{\rm op}\leq g`$ | $`\sum_{j=1}^m\Gamma_j^{-1}`$ | $`m/\gamma`$ |
 
 The operator cap allows orthogonal coupling directions to use the full cap concurrently. With equal rates, that lowers the leading infidelity by a factor of $`\sqrt m`$ relative to the Frobenius cap at the same numerical $`g`$. A single longest-lived mode attains the Frobenius optimum. For an operator cap, modes beyond the longest-lived $`m`$ leave the leading coefficient unchanged. The Frobenius cap represents fixed total squared calibrated hopping. Relating it to drive power on a device requires its coupling calibration.
 

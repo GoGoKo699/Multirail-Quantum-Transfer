@@ -25,15 +25,15 @@ Independent Markov loss from mode $`j`$ takes its excitation to system vacuum vi
 The one-excitation block of the no-jump propagator $`A`$ solves
 
 ```math
-\dot A=\left(-iH-\tfrac12\operatorname{diag}(\kappa I_E,\Gamma)\right)A,\qquad
-A(0)=I,\qquad \Gamma=\operatorname{diag}(\Gamma_1,\ldots,\Gamma_r).
+\dot A=\left(-iH-\tfrac12\mathrm{diag}(\kappa I_E,\Gamma)\right)A,\qquad
+A(0)=I,\qquad \Gamma=\mathrm{diag}(\Gamma_1,\ldots,\Gamma_r).
 ```
 
 Here the no-jump propagator is a way to calculate the unconditional channel. Any jump leaves the excitation vacuum, which is invariant under subsequent controls. Tracing out sender and bus also yields receiver vacuum when an excitation survives outside the receiver. The resulting channel has one received-code Kraus operator $`K=P_R A(T)|_S`$, with the balance of probability in receiver vacuum. In particular its squared fidelity against the ideal transferred state, minimized over purifications of all input states, is
 
 ```math
 F(K)=\min_{\rho\in\mathcal D(S)}
-\bigl|\operatorname{tr}(\rho W^\dagger K)\bigr|^2.
+\bigl|\mathrm{tr}(\rho W^\dagger K)\bigr|^2.
 ```
 
 This follows by taking the ideal-state expectation of the receiver-and-reference output. Only the Kraus operator into the received code contributes, and all sender density matrices occur as marginals of purifications. If $`K=aW`$ then the receiver implements a state-independent erasure channel of survival probability $`|a|^2`$, including on reference-entangled inputs. The analysis charges this full probability loss.

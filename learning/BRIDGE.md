@@ -17,14 +17,14 @@ Watrous's Schatten $`p=1,2,\infty`$ norms are the trace, Frobenius and operator 
 
 ## From a receive matrix to an unconditional channel
 
-Let $`W`$ be the desired sender-to-receiver isometry and let $`K`$ denote the receiver block of the actual one-excitation propagator. A sender state $`\rho`$ produces an excitation at the receiver with probability $`\operatorname{tr}(K\rho K^\dagger)`$. The quantum channel includes the vacuum and takes the form
+Let $`W`$ be the desired sender-to-receiver isometry and let $`K`$ denote the receiver block of the actual one-excitation propagator. A sender state $`\rho`$ produces an excitation at the receiver with probability $`\mathrm{tr}(K\rho K^\dagger)`$. The quantum channel includes the vacuum and takes the form
 
 ```math
 \rho\longmapsto K\rho K^\dagger+
-\operatorname{tr}[(I-K^\dagger K)\rho]\lvert\mathrm{vac}\rangle\langle\mathrm{vac}\rvert .
+\mathrm{tr}[(I-K^\dagger K)\rho]\lvert\mathrm{vac}\rangle\langle\mathrm{vac}\rvert .
 ```
 
-The second term accounts for the whole probability outside the receiver's one-excitation space, including loss to the environment and eventual excitation left elsewhere. The factor $`I-K^\dagger K`$ is positive because the passive evolution is contractive on the one-excitation sector. On a purification of $`\rho`$, the ideal output lives entirely in the receiver's code, orthogonal to the vacuum. Its overlap with the retained branch is $`\operatorname{tr}(\rho W^\dagger K)`$. Thus the unconditional squared fidelity for that purified input is $`\lvert\operatorname{tr}(\rho W^\dagger K)\rvert^2`$. Minimizing over all sender density matrices includes all possible reference correlations. [Operational fidelity and evolution](../science/model.md)
+The second term accounts for the whole probability outside the receiver's one-excitation space, including loss to the environment and eventual excitation left elsewhere. The factor $`I-K^\dagger K`$ is positive because the passive evolution is contractive on the one-excitation sector. On a purification of $`\rho`$, the ideal output lives entirely in the receiver's code, orthogonal to the vacuum. Its overlap with the retained branch is $`\mathrm{tr}(\rho W^\dagger K)`$. Thus the unconditional squared fidelity for that purified input is $`\lvert\mathrm{tr}(\rho W^\dagger K)\rvert^2`$. Minimizing over all sender density matrices includes all possible reference correlations. [Operational fidelity and evolution](../science/model.md)
 
 When the pulse produces $`K=\sqrt{s}\,W`$ with $`0\le s\le1`$, the same probability $`s`$ holds for every input. The excited receiver carries the exact target state whenever it arrives, and the unconditional squared fidelity is $`s`$. Both the vacuum cost and the transmitted coherence appear in a single test. [Pulse construction](../science/pulses.md)
 
