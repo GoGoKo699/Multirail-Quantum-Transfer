@@ -1,0 +1,21 @@
+# Multirail Quantum Transfer
+
+> A sharp fidelity law for transferring an unknown single-excitation qudit through lossy modes under matrix-norm caps on the coherent coupling.
+
+## Scientific result
+
+- [Scientific account](science/README.md): theorem and proof map.
+- [Transfer model](science/model.md): input code, Markov loss, admissible controls, receiver channel, squared fidelity and common endpoint-loss factor.
+- [Converse](science/converse.md): exposure, trace-norm length, weighted rank bound and refined finite-rate inequality.
+- [Pulse construction](science/pulses.md): inverse-designed rail advance and bus clearing, weighted cyclic schedule and exact receiver map.
+- [Fidelity frontier](science/frontier.md): leading optimized loss, finite-rate certificates, norm budgets and control scope.
+- [Related work](references/RELATED_WORK.md): scalar passage, degenerate transfer, transmon qudit input and subspace length.
+
+## Study and reproduce
+
+- [Learning route](learning/README.md): prerequisites and entry points.
+- [Bridge](learning/BRIDGE.md): Watrous's matrix and channel language applied to rail transfer.
+- [Thirty milestones](learning/MILESTONES.md): background and research narrative.
+- [Verification](verification/README.md): requirements, commands and finite numerical coverage.
+
+Read the model and frontier for the main theorem. Read the converse and pulse construction together to check optimality. Distinguish the one-excitation rail encoding from a vacuum–excitation code, a single-state transfer, and an unrestricted many-particle channel. Each coupling budget has its own admissible control set.
